@@ -1,5 +1,5 @@
-**Instituto Tecnológico Universitario Rumiñahui**
-**Desarrollo de Software - Programación Web**
+# Instituto Tecnológico Universitario Rumiñahui
+# Desarrollo de Software - Programación Web
 **Autor** Edwin Paúl Cevallos Usuay
 
 # Registro de Motos
