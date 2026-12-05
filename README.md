@@ -1,6 +1,6 @@
 # Instituto Tecnológico Universitario Rumiñahui
 # Desarrollo de Software - Programación Web
-**Autor** Edwin Paúl Cevallos Usuay
+**Autor:** Edwin Paúl Cevallos Usuay
 
 # Registro de Motos
 
@@ -22,9 +22,28 @@ Aplicación web funcional mediante la integración de React para la construcció
 
 ## Requisitos Previos
 
-* PHP >= 8.2 y Composer
-* Node.js y npm
+* PHP >= 8.3.36  
+* Composer 2.11.2
+* Node.js 24.22.3
+* npm 11.19.1
 * Servidor MySQL activo (XAMPP)
 
+## Instalar dependencias de backend y frontend
+* composer install
+* npm install
+
+## Configurar variables de entorno
+* cp .env.example .env
+* php artisan key:generate
+
+# Ejecutar migraciones
+* php artisan migrate
+
 ## Despliegue Local
-**composer run dev** Comando para inicializar el servidor.
+* composer run dev 
+
+## Xampp
+* La aplicación debe estar activa para que se pueda inspeccionar la página web.
+
+## Capturas
+* Las capturas se encuentran en la carpeta **capturas_frontend**, ubicada en el directorio raíz.
